@@ -13,7 +13,8 @@
 <script setup>
 import { ref } from 'vue'
 
-const videoUrl = ref('/test-video.mp4')
+// Using a publicly available test video
+const videoUrl = ref('https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_5MB.mp4')
 
 const onChapterClick = ({ chapter, index }) => {
   console.log('Chapter clicked:', chapter, index)
