@@ -13,8 +13,10 @@
 <script setup>
 import { ref } from 'vue'
 
-// Using a publicly available test video
-const videoUrl = ref('https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_5MB.mp4')
+// Using a publicly available test video with CORS support
+// Note: Thumbnail generation requires CORS-enabled videos
+// For local videos, thumbnails will work without CORS issues
+const videoUrl = ref('https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4')
 
 const onChapterClick = ({ chapter, index }) => {
   console.log('Chapter clicked:', chapter, index)
