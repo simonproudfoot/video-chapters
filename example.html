@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Chapters Example</title>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="app">
+    <h1>Video Chapters Example</h1>
+    <VideoChapters
+      :video-url="videoUrl"
+      :auto-generate="true"
+      :num-chapters="5"
+      @chapter-click="onChapterClick"
+    />
+  </div>
+
+  <script type="module">
+    import VideoChapters from './src/VideoChapters.vue'
+
+    const { createApp } = Vue
+
+    createApp({
+      components: {
+        VideoChapters
+      },
+      data() {
+        return {
+          videoUrl: '/path/to/your/video.mp4'
+        }
+      },
+      methods: {
+        onChapterClick({ chapter, index }) {
+          console.log('Chapter clicked:', chapter, index)
+        }
+      }
+    }).mount('#app')
+  </script>
+</body>
+</html>
+
