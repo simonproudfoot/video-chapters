@@ -11,6 +11,17 @@ A Vue 3 component for displaying video chapters with auto-generated thumbnails. 
 - ⚡ Works with local videos (no CORS issues)
 - 🎥 Supports both HTML5 video and Vimeo
 
+## Important Notes
+
+### CORS Requirements
+
+**Thumbnail generation requires CORS-enabled videos.** When using remote video URLs:
+- The video server must include `Access-Control-Allow-Origin` headers
+- Local videos (same origin) work without CORS issues
+- If thumbnails fail to generate, check the browser console for CORS errors
+
+For best results, host videos on the same domain or use a CORS-enabled CDN.
+
 ## Installation
 
 ```bash
